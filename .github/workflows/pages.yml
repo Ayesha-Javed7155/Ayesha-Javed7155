@@ -1,4 +1,5 @@
 name: Deploy portfolio to GitHub Pages
+# Publishes the root index.html as a GitHub Pages site.
 on:
   push:
     branches: [main]
