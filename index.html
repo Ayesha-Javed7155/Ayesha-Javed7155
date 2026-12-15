@@ -194,6 +194,35 @@ footer{text-align:center;padding:30px 0 46px;color:var(--soft);font-size:.92rem}
   .hang{animation:none}section{padding:20px 0;break-inside:avoid}
   *{box-shadow:none!important}
 }
+
+/* CV */
+.cv-panel{background:#fff;border:2px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);padding:28px}
+.cv-head{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:18px}
+.cv-head p{margin:6px 0 0;color:var(--soft)}
+.cv-download{cursor:pointer;font:inherit}
+.cv-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cv-block{border:1.5px solid #d9d1f5;border-radius:14px;padding:16px;background:#fcfbff}
+.cv-block h3{font-size:1.08rem;color:var(--violet-d);margin-bottom:8px}
+.cv-block p,.cv-block li{font-size:.94rem;line-height:1.55}
+.cv-block p{margin:5px 0}
+.cv-block ul{margin:6px 0 0;padding-left:19px}
+.cv-wide{grid-column:1/-1}
+@media(max-width:700px){.cv-grid{grid-template-columns:1fr}.cv-wide{grid-column:auto}}
+
+@media print{
+  body *{visibility:hidden!important}
+  #cv,#cv *{visibility:visible!important}
+  #cv{position:absolute!important;left:0!important;top:0!important;width:100%!important;padding:0!important;background:#fff!important}
+  #cv .wrap{width:100%!important}
+  #cv .cv-panel{border:0!important;box-shadow:none!important;padding:0!important}
+  #cv .cv-download,.cv-head .lead{display:none!important}
+  #cv .cv-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+  #cv .cv-block{break-inside:avoid;background:#fff!important}
+  #cv .cv-block p,#cv .cv-block li{font-size:9pt!important}
+  #cv h2{font-size:22pt!important}
+  #cv .cv-block h3{font-size:11pt!important}
+  @page{size:A4;margin:14mm}
+}
 </style>
 </head>
 <body>
@@ -239,6 +268,7 @@ footer{text-align:center;padding:30px 0 46px;color:var(--soft);font-size:.92rem}
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#cv">CV</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -384,6 +414,29 @@ footer{text-align:center;padding:30px 0 46px;color:var(--soft);font-size:.92rem}
           </div>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="cv">
+  <div class="wrap">
+    <div class="sec-h"><div class="tile c2"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></div><h2>My CV</h2></div>
+    <p class="lead">A quick overview of my education, technical skills, experience and projects.</p>
+    <div class="cv-panel">
+      <div class="cv-head">
+        <div><h2 style="font-size:1.8rem">Ayesha Javed</h2><p><strong>AI / Machine Learning Engineer</strong><br>Rawalpindi, Pakistan · 0311 5016828 · ayeshajaved7155@gmail.com</p></div>
+        <button class="btn main cv-download" type="button" onclick="window.print()">↓ Download CV (PDF)</button>
+      </div>
+      <div class="cv-grid">
+        <article class="cv-block cv-wide"><h3>Professional Summary</h3><p>Artificial Intelligence undergraduate with practical experience developing machine learning, computer vision and robotics projects using Python and tools such as TensorFlow, PyTorch, OpenCV and scikit-learn. Completed a six-week robotics and reinforcement learning internship at NCRA, NUST. Interested in building useful AI applications and contributing technical skills in a professional environment.</p></article>
+        <article class="cv-block"><h3>Education</h3><p><strong>BS Artificial Intelligence</strong><br>Capital University of Science and Technology (CUST), Islamabad</p><p>2023 – Present · 7th Semester<br>CGPA: 3.09 / 4.00<br>Expected Graduation: 2027</p></article>
+        <article class="cv-block"><h3>Technical Skills</h3><p><strong>Programming:</strong> Python, C++, SQL</p><p><strong>AI / ML:</strong> Machine Learning, Deep Learning, CNNs, Data Preprocessing, Model Evaluation</p><p><strong>Libraries:</strong> TensorFlow, Keras, PyTorch, scikit-learn, NumPy, Pandas</p><p><strong>Other:</strong> OpenCV, PyBullet, Git, GitHub, HTML, CSS</p></article>
+        <article class="cv-block"><h3>Experience</h3><p><strong>Robotics &amp; Reinforcement Learning Intern</strong><br>National Centre of Robotics and Automation (NCRA), NUST</p><p>31 July – 9 September 2026 · Six weeks</p><ul><li>Worked on a simulated voice-controlled home robot using Python and PyBullet.</li><li>Tested navigation, obstacle avoidance, voice commands and object-related tasks.</li></ul></article>
+        <article class="cv-block"><h3>Certification &amp; Languages</h3><p><strong>Certification:</strong> UX/UI Basic Course — Coursera</p><p><strong>Languages:</strong> English, Urdu, Punjabi</p></article>
+        <article class="cv-block cv-wide"><h3>Selected Projects</h3><p><strong>Voice-Controlled Home Robot</strong> — Simulated robot that responds to voice commands, navigates a virtual environment and avoids obstacles. <em>(Python, PyBullet, OpenCV)</em></p><p><strong>University Governance Consistency Checker</strong> — Analyzes governance clauses and flags potentially conflicting relationships using knowledge graphs and semantic analysis. <em>(Python, Streamlit, RDFLib, NLP)</em></p><p><strong>StegoLab</strong> — Tool for hiding and extracting messages in images and WAV audio, with integrity and distortion checks. <em>(Python, Gradio, NumPy)</em></p><p><strong>Urdu Handwritten Digit Classifier</strong> — Recognizes handwritten Urdu digits using image preprocessing and feature extraction.</p><p><strong>Fruit Classifier</strong> — CNN-based fruit image classification model. <em>(Python, TensorFlow)</em></p></article>
+      </div>
+      <p style="margin:16px 0 0;color:var(--soft);font-size:.9rem">Select “Download CV (PDF)” and choose “Save as PDF” in your browser’s print window.</p>
     </div>
   </div>
 </section>
