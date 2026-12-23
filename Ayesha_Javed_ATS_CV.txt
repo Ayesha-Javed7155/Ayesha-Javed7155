@@ -1,0 +1,35 @@
+AYESHA JAVED
+Rawalpindi, Pakistan | 0311 5016828 | ayeshajaved7155@gmail.com
+
+PROFESSIONAL SUMMARY
+Artificial Intelligence undergraduate with hands-on experience in machine learning, computer vision, and robotics projects using Python and relevant AI tools. Completed a six-week robotics and reinforcement learning internship at NCRA, NUST. Seeking an internship or entry-level opportunity to apply programming and problem-solving skills to practical AI solutions.
+
+TECHNICAL SKILLS
+Programming: Python, C++, SQL
+Machine Learning: Machine Learning, Deep Learning, CNNs, Reinforcement Learning, Data Preprocessing, Model Evaluation
+Libraries: TensorFlow, Keras, PyTorch, scikit-learn, NumPy, Pandas, OpenCV
+Tools: PyBullet, Git, GitHub, HTML, CSS, Canva, MS Office
+
+EDUCATION
+Bachelor of Science in Artificial Intelligence — Capital University of Science and Technology (CUST), Islamabad
+2023–Present | 7th Semester | CGPA: 3.14/4.00 | Expected Graduation: 2027
+
+EXPERIENCE
+Robotics and Reinforcement Learning Intern — National Centre of Robotics and Automation (NCRA), NUST
+31 July – 9 September 2026 | Six-week internship
+• Worked on a simulated voice-controlled home robot using Python and PyBullet.
+• Tested voice-command interaction, robot navigation, and obstacle-avoidance behavior in simulation.
+• Explored reinforcement learning concepts through robot task and reward experimentation.
+
+SELECTED PROJECTS
+Voice-Controlled Home Robot | Python, PyBullet, OpenCV: Simulated home robot responding to voice commands, navigating a virtual environment, and avoiding obstacles.
+University Governance Consistency Checker | Python, Streamlit, RDFLib, NLP: Analyzes governance clauses and flags potentially conflicting relationships using knowledge graphs and semantic analysis.
+StegoLab | Python, Gradio, NumPy, Pillow, SoundFile: Hides and extracts messages in images and WAV audio, with integrity checks.
+Urdu Handwritten Digit Classifier: Recognizes handwritten Urdu digits using preprocessing and feature extraction.
+Fruit Classifier | Python, TensorFlow, CNN: CNN-based fruit image classification model.
+
+CERTIFICATION
+UX/UI Basic Course — Coursera
+
+LANGUAGES
+English, Urdu, Punjabi
