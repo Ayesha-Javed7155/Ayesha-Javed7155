@@ -30,3 +30,18 @@ img{background:var(--peach2)}
 @media(max-width:800px){.links{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px;scrollbar-width:thin}.links a{white-space:nowrap}.nav{position:relative}.project-photo{height:190px}}
 @media(max-width:480px){.links{gap:15px}.links a{font-size:.59rem}.hero-art{min-height:250px}.project-photo{height:205px}.page-hero h1{font-size:2.7rem}.section-head{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.hero-art img,.mini-visual img,.project-photo,.experience-art img{transition:none}}
+
+/* Refined finish: soft editorial corners, balanced depth and cleaner hover states */
+.top{box-shadow:0 10px 28px #1b120e18}
+.hero-copy,.hero-art,.page-hero .wrap>div:first-child,.mini-visual,.panel,.project,.skill,.experience-art,.contact-box{border-radius:10px}
+.hero-art,.mini-visual,.experience-art{box-shadow:0 12px 30px #54271f12}
+.project{border-radius:10px;transition:transform .22s ease,box-shadow .22s ease}
+.project:hover{transform:translateY(-4px);box-shadow:0 16px 34px #54271f18}
+.project-photo{border-radius:9px 9px 0 0}
+.skill{border-radius:9px;transition:transform .2s ease,box-shadow .2s ease}
+.skill:hover{transform:translateY(-3px);box-shadow:0 12px 25px #54271f12}
+.btn{border-radius:5px}
+.hero-copy{position:relative}
+.hero-copy:after{content:"";position:absolute;right:22px;top:22px;width:54px;height:54px;border:1px solid #54271f35;border-radius:50%;pointer-events:none}
+@media(max-width:800px){.hero-copy:after{width:38px;height:38px;right:14px;top:14px}}
+@media(prefers-reduced-motion:reduce){.project,.skill{transition:none}}
